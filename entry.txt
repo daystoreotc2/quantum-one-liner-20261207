@@ -1,0 +1,1 @@
+Schrödinger’s cat reviews my code: until someone opens the PR, it both works and doesn’t — and the cat still requests changes.
